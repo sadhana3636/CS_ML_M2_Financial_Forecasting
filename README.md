@@ -1,4 +1,4 @@
-# -Distributed-Machine-Learning**FILE 1**
+# -Distributed-Machine-Learning- Financial Forecasting
 
 # 💻 Banking Data Analysis with Apache Spark – Data Parallelism Project
 
@@ -449,19 +449,6 @@ This project was originally designed for Hadoop and Hive, but I implemented it u
 
 ---
 
-## 📁 How to Run
-1. Open `Google Colab`.
-2. Upload `bank.csv`.
-3. Run each code block in sequence (questions 1 to 18).
-4. Review outputs and document insights as needed.
-
----
-
-## 📸 Screenshots & Reporting
-- I have documented each question with code, output, and a short explanation for submission in Google Docs/PDF format.
-
----
-
 ## 📤 Submission Info
 - Project delivered in Jupyter/Colab notebook format.
 - Screenshots of code + output for each question pasted into Google Docs.
@@ -470,6 +457,5 @@ This project was originally designed for Hadoop and Hive, but I implemented it u
 ---
 
 ## 🙋‍♂️ Author
-- **Name:** Sai Kumar T
-- **Project:** Hadoop + Hive Banking Project (Pandas Adaptation)
-- **Date:** January 2026
+- **Name:** Sadhana B
+- **Project:** Hadoop + Hive Banking Project
